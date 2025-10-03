@@ -1,7 +1,7 @@
 # React Quiz Game
 
 A quiz application built with **React + TypeScript + TailwindCSS**.
-Plans to incorporate a real time leaderboard with Firebase
+Has a real time leaderboard with Firebase
 Users can choose from a list of available quizzes, and answer multiple choice of true/false questions
 
 ---
